@@ -194,3 +194,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 *Built with ❤️ for a private, compliant, and inclusive Web3 future.*
+
+## Status (checkup 2026-08-18)
+> Revisado na campanha de repo-checkup. Relatorio completo: `~/repo-checkup/reports/zkKYC-Bridge.md` (local do mantenedor, nao no repo).
+- **Build/Install**: scaffold/referencia sem build (sem package.json / pyproject.toml / go.mod)
+- **Smoke test**: N/A (repo sem codigo-fonte para executar)
+- **Para rodar de ponta-a-ponta precisa de**: nenhum servico externo
+- **Inconsistencias conhecidas (README vs codigo)**: nenhuma
+- **Seguranca**: sem vulns altas remediadas automaticamente
+- **Estado resumido**: scaffold/referencia sem aplicacao para rodar — repo ainda nao possui codigo-fonte real (so documentacao/community)
